@@ -1,0 +1,15 @@
+# 密钥
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 原始数据集（体积大，用脚本下载）
+data/raw/
+
+# 系统文件
+Thumbs.db
