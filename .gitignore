@@ -10,6 +10,12 @@ venv/
 
 # 原始数据集（体积大，用脚本下载）
 data/raw/
+third_party/SANE/data/
+third_party/SANE/runs/
+
+# 实验原始指标（11 MB，可用复现命令重生成）
+*.metrics.json
+experiments/**/logs/
 
 # 系统文件
 Thumbs.db

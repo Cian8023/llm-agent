@@ -1,0 +1,24 @@
+llm:
+  model: deepseek-v4.1-flash-1214
+  max_tokens: 512
+  temperature: 0.0
+  max_retries: 1
+  retry_base_s: 1.0
+  retry_max_s: 30.0
+embedding:
+  provider: api
+  api:
+    model: text-embedding-v3
+    dimension: 1024
+    base_url: '${EMBEDDING_BASE_URL}'
+    api_key: '${EMBED_API_KEY}'
+method:
+  method: rag
+  rag_chunk_size: 512
+  k: 3
+  rag_user_only: false
+  w: 10
+  sane:
+    extraction_enabled: true
+    selection_enabled: true
+    synopsis_include_excerpt: true
