@@ -46,7 +46,7 @@ experiments/hotpotqa-1000/   四配置消融结果
 - **模型**：LLM = 阿里云百炼托管 `deepseek-v4.1-flash-1214`（**必须关闭思考**，否则 `max_tokens` 被 reasoning 吃光、返回空答案且不报错）；embedding = 百炼 `text-embedding-v3`（1024 维，**单批上限 10 条**，需设 `EMBED_API_BATCH_SIZE=10`）
 - **指标**：EM / F1、平均 LM 调用次数、平均耗时、token 消耗
 - **变量**：`selection_enabled` × `extraction_enabled` 的 2×2 组合，只改 yaml 或用 `--overrides sane.xxx`，不改代码
-- **代码**：`D:\aaaa\SANE`（AAAI 2027 官方实现，arXiv 2608.00658）
+- **代码**：`third_party/SANE`（AAAI 2027 官方实现，arXiv 2608.00658；本地改动见该目录 `MODIFICATIONS.md`）
 
 | 配置 | method | selection | extraction |
 |---|---|---|---|
